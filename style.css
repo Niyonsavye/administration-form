@@ -1,0 +1,112 @@
+/* Styles généraux pour le corps de la page */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #eef3f6; /* Teinte plus douce */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh; /* Utiliser min-height pour les petits écrans */
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box; /* Pour inclure padding et border dans la hauteur/largeur */
+}
+
+/* Styles pour le conteneur principal du formulaire */
+.container {
+    background-color: #ffffff;
+    padding: 50px; /* Plus d'espace intérieur */
+    border-radius: 12px; /* Coins plus arrondis */
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1); /* Ombre plus prononcée */
+    width: 100%;
+    max-width: 550px;
+    animation: fadeIn 0.8s ease-in-out; /* Animation de fondu au chargement */
+}
+
+/* Styles pour le titre */
+h1 {
+    color: #2c3e50; /* Couleur plus profonde */
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2em;
+    font-weight: 600;
+}
+
+/* Styles pour chaque groupe de formulaire */
+.form-group {
+    margin-bottom: 25px; /* Plus d'espace entre les groupes */
+    display: flex;
+    flex-direction: column;
+}
+
+/* Styles pour les étiquettes */
+label {
+    margin-bottom: 10px;
+    font-weight: 600;
+    color: #34495e;
+    font-size: 1.1em;
+}
+
+/* Styles pour les listes déroulantes */
+select {
+    width: 100%;
+    padding: 12px 15px; /* Plus d'espace à l'intérieur */
+    border: 1px solid #dcdfe6;
+    border-radius: 8px; /* Coins plus arrondis */
+    font-size: 16px;
+    color: #495057;
+    background-color: #fafbfd;
+    transition: border-color 0.3s ease, box-shadow 0.3s ease; /* Ajout d'une transition fluide */
+    cursor: pointer;
+    
+    /* Le reste de votre code pour l'apparence, tel que l'image SVG, reste le même */
+    appearance: none;
+    background-image: url('data:image/svg+xml;charset=UTF-8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg>');
+    background-repeat: no-repeat;
+    background-position: right 15px center;
+    background-size: 1.2em; /* Plus grande flèche */
+}
+
+/* Effet de survol et de focus pour une meilleure interaction */
+select:hover {
+    border-color: #aeb5b8;
+}
+
+select:focus {
+    outline: none;
+    border-color: #3498db;
+    box-shadow: 0 0 0 3px rgba(52, 152, 219, 0.2);
+}
+
+/* Styles pour les listes déroulantes désactivées */
+select:disabled {
+    background-color: #f0f2f5;
+    color: #aeb5b8;
+    cursor: not-allowed;
+    opacity: 0.7; /* Légèrement transparent */
+}
+
+/* Styles pour le message final */
+#message {
+    text-align: center;
+    margin-top: 40px;
+    padding: 18px;
+    background-color: #e8f7e8; /* Vert plus clair */
+    color: #238b45; /* Vert plus foncé */
+    border: 1px solid #d1ead1;
+    border-radius: 8px;
+    font-weight: 600;
+    font-size: 1.1em;
+    transition: all 0.5s ease-in-out; /* Ajout d'une transition */
+}
+
+/* Animation de fondu */
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sélection de Provinces, Communes et Collines</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Sélection administrative du Burundi</h1>
+        <div class="form-group province-group">
+            <label for="province">Province :</label>
+            <select id="province">
+                <option value="">-- Sélectionnez une province --</option>
+            </select>
+        </div>
+
+        <div class="form-group commune-group">
+            <label for="commune">Commune :</label>
+            <select id="commune" disabled>
+                <option value="">-- Sélectionnez une commune --</option>
+            </select>
+        </div>
+
+        <div class="form-group colline-group">
+            <label for="colline">Colline :</label>
+            <select id="colline" disabled>
+                <option value="">-- Sélectionnez une colline --</option>
+            </select>
+        </div>
+        <p id="message"></p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
